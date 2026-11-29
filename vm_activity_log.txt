@@ -1,0 +1,18 @@
+[2026-11-29 17:40:03] Hostname changed to adovm-lab
+[2026-11-29 17:40:03] IP address set to 192.168.1.50
+[2026-11-29 17:41:06] Attack succeeded: Penetration attempt
+[2026-11-29 17:41:22] Attack succeeded: Port scan detected
+[2026-11-29 17:41:31] Attack succeeded: Brute force login attempt
+[2026-11-29 17:41:36] Attack succeeded: Malware upload attempt on FTP
+[2026-11-29 17:41:41] Attack succeeded: DDoS on HTTP service
+[2026-11-29 17:42:16] ssh service stopped
+[2026-11-29 17:42:47] ssh service stopped
+[2026-11-29 17:43:15] ftp service stopped
+[2026-11-29 17:43:55] Firewall active
+[2026-11-29 17:44:23] http service started
+[2026-11-29 17:44:53] http service stopped
+[2026-11-29 17:45:01] http service started
+[2026-11-29 17:45:49] Firewall active
+[2026-11-29 17:45:49] ssh service stopped
+[2026-11-29 17:45:49] ftp service stopped
+[2026-11-29 17:45:52] Quiz mode completed with score: 35
